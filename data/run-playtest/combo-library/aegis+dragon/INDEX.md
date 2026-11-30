@@ -1,9 +1,10 @@
 # Combo-gated levels — `aegis+dragon`
 
-9 levels where, inside at least one kit, no single card wins and this pair does.
+10 levels where, inside at least one kit, no single card wins and this pair does.
 
 | id | slot | none | this pair | kits it is gated under | other pairs in those kits | solvents that crack it | pure | date |
 |---|---|---|---|---|---|---|---|---|
+| checker-L7-v16-s334 | L7 | 0% | **60%** | [aegis dragon queen-pulse sacrifice] | — (unique answer) | become-king 40% | no | 2026-11-30 |
 | moat-L7-v16-s273 | L7 | 0% | **63%** | [dragon twin aegis rabies-dart] | — (unique answer) | knight-hop 10%, become-king 60% | no | 2026-09-30 |
 | moat-L7-v17-s328 | L7 | 0% | **67%** | [twin vanguard aegis dragon] | — (unique answer) | bishop-step 33%, knight-hop 20%, become-king 70% | no | 2026-11-24 |
 | moat-L7-v20-s323 | L7 | 0% | **80%** | [duchess summon-knight aegis dragon] | dragon+summon-knight, dragon+duchess, dragon+queen-pulse | bishop-step 20% | no | 2026-11-19 |
