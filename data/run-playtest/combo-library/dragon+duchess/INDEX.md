@@ -1,6 +1,6 @@
 # Combo-gated levels — `dragon+duchess`
 
-14 levels where, inside at least one kit, no single card wins and this pair does.
+15 levels where, inside at least one kit, no single card wins and this pair does.
 
 | id | slot | none | this pair | kits it is gated under | other pairs in those kits | solvents that crack it | pure | date |
 |---|---|---|---|---|---|---|---|---|
@@ -18,5 +18,6 @@
 | moat-L8-v5-s330 | L8 | 0% | **63%** | [duchess summon-knight dragon page] | — (unique answer) | bishop-step 10%, knight-hop 10%, become-king 100% | no | 2026-11-26 |
 | moat-L8-v8-s251 | L8 | 0% | **60%** | [aegis duchess dragon sacrifice] | — (unique answer) | knight-hop 100%, become-king 100% | no | 2026-09-09 |
 | moat-L9-v12-s249 | L9 | 0% | **93%** | [convert duchess dragon freeze-ray] | bishop-step+dragon, dragon+rewind, duchess+freeze-ray, dragon+freeze-ray, duchess+vanguard, dragon+twin | become-king 90% | no | 2026-09-07 |
+| checker-L10-v18-s341 | L10 | 0% | **60%** | [bishop-squire dragon duchess page] | dragon+smoke | knight-hop 100%, become-king 17% | no | 2026-12-07 |
 
 Each `<id>.json` holds the level definition, a paste-ready runs.ts snippet, every gating kit, and the full measured matrix row.
