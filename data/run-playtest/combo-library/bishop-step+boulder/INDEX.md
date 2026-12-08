@@ -1,9 +1,10 @@
 # Combo-gated levels — `bishop-step+boulder`
 
-12 levels where, inside at least one kit, no single card wins and this pair does.
+13 levels where, inside at least one kit, no single card wins and this pair does.
 
 | id | slot | none | this pair | kits it is gated under | other pairs in those kits | solvents that crack it | pure | date |
 |---|---|---|---|---|---|---|---|---|
+| checker-L7-v13-s342 | L7 | 0% | **73%** | [bishop-step boulder convert smoke] | boulder+queen-pulse | become-king 60% | no | 2026-12-08 |
 | checker-L7-v17-s289 | L7 | 0% | **60%** | [bishop-step boulder convert smoke] | — (unique answer) | become-king 100% | no | 2026-10-16 |
 | moat-L7-v1-s283 | L7 | 0% | **73%** | [bishop-step boulder freeze-ray poison-dart] | bishop-step+rewind | knight-hop 50%, become-king 100% | no | 2026-10-10 |
 | checker-L8-v13-s295 | L8 | 0% | **63%** | [bishop-step boulder convert rabies-dart] | — (unique answer) | become-king 100% | no | 2026-10-22 |

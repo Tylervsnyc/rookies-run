@@ -1,6 +1,6 @@
 # Rookie's Revenge — pair synergy report
 
-Generated 2026-12-07 by `scripts/run-playtest/combo-discover.ts`.
+Generated 2026-12-08 by `scripts/run-playtest/combo-discover.ts`.
 
 ## Combo-gating is KIT-relative (the finding that reshaped this search)
 
@@ -16,14 +16,14 @@ A level gated under MANY kits is more valuable (it can ship in several runs); wi
 
 Card pool searched: **23 abilities** → 253 possible pairs. All 23 built abilities → 253 pairs.
 
-Subjects screened: **7391** · combo-gated: **259** · solvable with no ability: 83 · every kit disqualified by one of its own cards: 5268 · a kit survived but no pair cleared: 1453 · failed the high-trial confirm: 328
+Subjects screened: **7450** · combo-gated: **260** · solvable with no ability: 83 · every kit disqualified by one of its own cards: 5311 · a kit survived but no pair cleared: 1466 · failed the high-trial confirm: 330
 
 ## Pairs that produced combo-gated levels
 
 | pair | levels | slots | best win % | unique-answer levels | pure levels |
 |---|---|---|---|---|---|
 | `dragon+duchess` | 15 | L6 L7 L8 L9 L10 | 93% | 7 | 0 |
-| `bishop-step+boulder` | 12 | L7 L8 L9 | 100% | 8 | 0 |
+| `bishop-step+boulder` | 13 | L7 L8 L9 | 100% | 8 | 0 |
 | `aegis+dragon` | 11 | L7 L8 L9 L10 | 80% | 8 | 0 |
 | `boulder+dragon` | 11 | L7 L8 L9 L10 | 77% | 9 | 0 |
 | `aegis+page` | 10 | L7 L8 L9 L10 | 80% | 6 | 0 |
@@ -42,10 +42,10 @@ Subjects screened: **7391** · combo-gated: **259** · solvable with no ability:
 | `aegis+queen-pulse` | 6 | L7 L8 L9 | 80% | 5 | 0 |
 | `bishop-step+freeze-ray` | 6 | L7 L8 | 100% | 3 | 0 |
 | `bishop-step+smoke` | 6 | L7 L8 L10 | 100% | 2 | 0 |
+| `boulder+queen-pulse` | 6 | L7 L8 | 77% | 3 | 0 |
 | `decoy+dragon` | 6 | L7 L8 L10 | 80% | 3 | 0 |
 | `dragon+freeze-ray` | 6 | L7 L9 L10 | 97% | 0 | 0 |
 | `bishop-step+convert` | 5 | L7 L8 | 77% | 2 | 0 |
-| `boulder+queen-pulse` | 5 | L7 L8 | 77% | 3 | 0 |
 | `convert+queen-pulse` | 5 | L7 L8 L10 | 97% | 4 | 0 |
 | `freeze-ray+queen-pulse` | 5 | L8 L9 L10 | 80% | 3 | 0 |
 | `poison-dart+queen-pulse` | 5 | L7 L8 L9 | 83% | 2 | 0 |
@@ -134,8 +134,8 @@ The card that appears in the most winning pairs is the one to build future runs 
 | ability | gating pairs it appears in | gated levels | pairs |
 |---|---|---|---|
 | `dragon` | 17 | 72 | `aegis+dragon`, `become-king+dragon`, `bishop-squire+dragon`, `bishop-step+dragon`, `boulder+dragon`, `convert+dragon`, `decoy+dragon`, `dragon+duchess`, `dragon+freeze-ray`, `dragon+poison-dart`, `dragon+queen-pulse`, `dragon+rabies-dart`, `dragon+rewind`, `dragon+smoke`, `dragon+summon-knight`, `dragon+twin`, `dragon+vanguard` |
-| `bishop-step` | 17 | 65 | `aegis+bishop-step`, `become-king+bishop-step`, `bishop-squire+bishop-step`, `bishop-step+boulder`, `bishop-step+convert`, `bishop-step+decoy`, `bishop-step+dragon`, `bishop-step+duchess`, `bishop-step+freeze-ray`, `bishop-step+page`, `bishop-step+poison-dart`, `bishop-step+rabies-dart`, `bishop-step+rewind`, `bishop-step+smoke`, `bishop-step+summon-knight`, `bishop-step+twin`, `bishop-step+vanguard` |
-| `queen-pulse` | 16 | 56 | `aegis+queen-pulse`, `become-king+queen-pulse`, `bishop-squire+queen-pulse`, `boulder+queen-pulse`, `convert+queen-pulse`, `decoy+queen-pulse`, `dragon+queen-pulse`, `duchess+queen-pulse`, `freeze-ray+queen-pulse`, `page+queen-pulse`, `poison-dart+queen-pulse`, `queen-pulse+rabies-dart`, `queen-pulse+smoke`, `queen-pulse+summon-knight`, `queen-pulse+twin`, `queen-pulse+vanguard` |
+| `bishop-step` | 17 | 66 | `aegis+bishop-step`, `become-king+bishop-step`, `bishop-squire+bishop-step`, `bishop-step+boulder`, `bishop-step+convert`, `bishop-step+decoy`, `bishop-step+dragon`, `bishop-step+duchess`, `bishop-step+freeze-ray`, `bishop-step+page`, `bishop-step+poison-dart`, `bishop-step+rabies-dart`, `bishop-step+rewind`, `bishop-step+smoke`, `bishop-step+summon-knight`, `bishop-step+twin`, `bishop-step+vanguard` |
+| `queen-pulse` | 16 | 57 | `aegis+queen-pulse`, `become-king+queen-pulse`, `bishop-squire+queen-pulse`, `boulder+queen-pulse`, `convert+queen-pulse`, `decoy+queen-pulse`, `dragon+queen-pulse`, `duchess+queen-pulse`, `freeze-ray+queen-pulse`, `page+queen-pulse`, `poison-dart+queen-pulse`, `queen-pulse+rabies-dart`, `queen-pulse+smoke`, `queen-pulse+summon-knight`, `queen-pulse+twin`, `queen-pulse+vanguard` |
 | `duchess` | 14 | 40 | `aegis+duchess`, `bishop-squire+duchess`, `bishop-step+duchess`, `decoy+duchess`, `dragon+duchess`, `duchess+freeze-ray`, `duchess+page`, `duchess+queen-pulse`, `duchess+rabies-dart`, `duchess+rewind`, `duchess+smoke`, `duchess+summon-knight`, `duchess+swap`, `duchess+vanguard` |
 | `summon-knight` | 13 | 17 | `bishop-step+summon-knight`, `boulder+summon-knight`, `convert+summon-knight`, `decoy+summon-knight`, `dragon+summon-knight`, `duchess+summon-knight`, `freeze-ray+summon-knight`, `page+summon-knight`, `poison-dart+summon-knight`, `queen-pulse+summon-knight`, `rewind+summon-knight`, `smoke+summon-knight`, `summon-knight+swap` |
 | `page` | 12 | 47 | `aegis+page`, `bishop-step+page`, `boulder+page`, `convert+page`, `decoy+page`, `duchess+page`, `freeze-ray+page`, `page+queen-pulse`, `page+rabies-dart`, `page+rewind`, `page+smoke`, `page+summon-knight` |
@@ -147,7 +147,7 @@ The card that appears in the most winning pairs is the one to build future runs 
 | `rewind` | 8 | 32 | `become-king+rewind`, `bishop-step+rewind`, `convert+rewind`, `dragon+rewind`, `duchess+rewind`, `page+rewind`, `rewind+summon-knight`, `rewind+twin` |
 | `decoy` | 8 | 22 | `become-king+decoy`, `bishop-step+decoy`, `convert+decoy`, `decoy+dragon`, `decoy+duchess`, `decoy+page`, `decoy+queen-pulse`, `decoy+summon-knight` |
 | `vanguard` | 8 | 22 | `bishop-squire+vanguard`, `bishop-step+vanguard`, `convert+vanguard`, `dragon+vanguard`, `duchess+vanguard`, `knight-hop+vanguard`, `queen-pulse+vanguard`, `swap+vanguard` |
-| `boulder` | 7 | 35 | `bishop-step+boulder`, `boulder+convert`, `boulder+dragon`, `boulder+knight-hop`, `boulder+page`, `boulder+queen-pulse`, `boulder+summon-knight` |
+| `boulder` | 7 | 36 | `bishop-step+boulder`, `boulder+convert`, `boulder+dragon`, `boulder+knight-hop`, `boulder+page`, `boulder+queen-pulse`, `boulder+summon-knight` |
 | `become-king` | 7 | 21 | `become-king+bishop-step`, `become-king+decoy`, `become-king+dragon`, `become-king+freeze-ray`, `become-king+poison-dart`, `become-king+queen-pulse`, `become-king+rewind` |
 | `rabies-dart` | 6 | 16 | `bishop-squire+rabies-dart`, `bishop-step+rabies-dart`, `dragon+rabies-dart`, `duchess+rabies-dart`, `page+rabies-dart`, `queen-pulse+rabies-dart` |
 | `poison-dart` | 6 | 14 | `become-king+poison-dart`, `bishop-step+poison-dart`, `dragon+poison-dart`, `poison-dart+queen-pulse`, `poison-dart+summon-knight`, `poison-dart+twin` |
@@ -162,109 +162,109 @@ Real signal: a pair that has been played on several surviving levels and never g
 
 | pair | levels it was played on |
 |---|---|
-| `aegis+sacrifice` | 404 |
+| `aegis+sacrifice` | 408 |
 | `boulder+rewind` | 228 |
-| `bishop-squire+page` | 225 |
+| `bishop-squire+page` | 227 |
 | `sacrifice+smoke` | 222 |
-| `magnet+rewind` | 215 |
-| `aegis+twin` | 211 |
-| `aegis+decoy` | 197 |
-| `rabies-dart+twin` | 195 |
-| `become-king+duchess` | 191 |
-| `poison-dart+rabies-dart` | 188 |
-| `magnet+sacrifice` | 174 |
-| `become-king+page` | 172 |
-| `boulder+duchess` | 165 |
-| `freeze-ray+rabies-dart` | 162 |
-| `freeze-ray+sacrifice` | 160 |
-| `rewind+smoke` | 160 |
+| `magnet+rewind` | 218 |
+| `aegis+twin` | 213 |
+| `aegis+decoy` | 198 |
+| `rabies-dart+twin` | 197 |
+| `become-king+duchess` | 192 |
+| `poison-dart+rabies-dart` | 189 |
+| `magnet+sacrifice` | 175 |
+| `become-king+page` | 173 |
+| `boulder+duchess` | 168 |
+| `freeze-ray+rabies-dart` | 163 |
+| `aegis+summon-knight` | 162 |
+| `freeze-ray+sacrifice` | 162 |
+| `rewind+smoke` | 161 |
+| `bishop-squire+smoke` | 160 |
 | `become-king+twin` | 159 |
-| `bishop-squire+smoke` | 159 |
-| `aegis+summon-knight` | 158 |
+| `decoy+poison-dart` | 157 |
 | `become-king+vanguard` | 156 |
-| `decoy+poison-dart` | 156 |
-| `duchess+sacrifice` | 153 |
-| `aegis+bishop-squire` | 152 |
+| `duchess+sacrifice` | 155 |
+| `aegis+bishop-squire` | 153 |
+| `become-king+summon-knight` | 152 |
 | `bishop-squire+summon-knight` | 152 |
-| `become-king+summon-knight` | 151 |
-| `page+twin` | 151 |
-| `poison-dart+rewind` | 151 |
-| `rabies-dart+sacrifice` | 151 |
-| `smoke+vanguard` | 150 |
-| `bishop-squire+magnet` | 149 |
-| `convert+twin` | 149 |
-| `magnet+queen-pulse` | 149 |
-| `poison-dart+smoke` | 149 |
+| `page+twin` | 152 |
+| `poison-dart+rewind` | 152 |
+| `rabies-dart+sacrifice` | 152 |
+| `smoke+vanguard` | 152 |
+| `convert+twin` | 151 |
+| `bishop-squire+magnet` | 150 |
+| `magnet+queen-pulse` | 150 |
+| `poison-dart+smoke` | 150 |
+| `decoy+twin` | 149 |
+| `duchess+magnet` | 149 |
+| `page+poison-dart` | 149 |
 | `boulder+magnet` | 148 |
+| `decoy+vanguard` | 148 |
+| `dragon+page` | 148 |
+| `sacrifice+vanguard` | 148 |
+| `twin+vanguard` | 148 |
+| `become-king+bishop-squire` | 147 |
+| `become-king+boulder` | 147 |
+| `bishop-squire+poison-dart` | 147 |
 | `bishop-step+sacrifice` | 147 |
-| `dragon+page` | 147 |
-| `duchess+magnet` | 147 |
+| `boulder+decoy` | 147 |
+| `boulder+sacrifice` | 147 |
+| `boulder+vanguard` | 147 |
+| `freeze-ray+vanguard` | 147 |
 | `magnet+rabies-dart` | 147 |
-| `page+poison-dart` | 147 |
-| `twin+vanguard` | 147 |
-| `become-king+bishop-squire` | 146 |
-| `become-king+boulder` | 146 |
+| `magnet+summon-knight` | 147 |
+| `rabies-dart+rewind` | 147 |
+| `rewind+sacrifice` | 147 |
+| `summon-knight+vanguard` | 147 |
+| `aegis+boulder` | 146 |
+| `aegis+magnet` | 146 |
+| `aegis+poison-dart` | 146 |
+| `become-king+convert` | 146 |
+| `become-king+magnet` | 146 |
+| `become-king+rabies-dart` | 146 |
+| `bishop-squire+decoy` | 146 |
+| `bishop-squire+rewind` | 146 |
+| `bishop-squire+sacrifice` | 146 |
+| `bishop-step+magnet` | 146 |
 | `boulder+freeze-ray` | 146 |
-| `boulder+sacrifice` | 146 |
-| `decoy+twin` | 146 |
-| `freeze-ray+vanguard` | 146 |
-| `magnet+summon-knight` | 146 |
+| `boulder+poison-dart` | 146 |
+| `boulder+smoke` | 146 |
+| `convert+duchess` | 146 |
+| `convert+magnet` | 146 |
+| `convert+sacrifice` | 146 |
+| `decoy+freeze-ray` | 146 |
+| `decoy+magnet` | 146 |
+| `decoy+rewind` | 146 |
+| `decoy+sacrifice` | 146 |
+| `decoy+smoke` | 146 |
+| `dragon+magnet` | 146 |
+| `dragon+sacrifice` | 146 |
+| `duchess+poison-dart` | 146 |
+| `freeze-ray+magnet` | 146 |
+| `freeze-ray+poison-dart` | 146 |
+| `freeze-ray+rewind` | 146 |
+| `magnet+page` | 146 |
+| `magnet+poison-dart` | 146 |
+| `magnet+smoke` | 146 |
 | `magnet+twin` | 146 |
 | `magnet+vanguard` | 146 |
-| `sacrifice+vanguard` | 146 |
+| `poison-dart+vanguard` | 146 |
+| `queen-pulse+rewind` | 146 |
+| `rabies-dart+smoke` | 146 |
+| `rabies-dart+vanguard` | 146 |
+| `rewind+vanguard` | 146 |
+| `sacrifice+summon-knight` | 146 |
+| `summon-knight+twin` | 146 |
 | `aegis+convert` | 145 |
-| `aegis+magnet` | 145 |
-| `aegis+poison-dart` | 145 |
-| `become-king+magnet` | 145 |
-| `become-king+rabies-dart` | 145 |
-| `bishop-squire+decoy` | 145 |
-| `bishop-squire+poison-dart` | 145 |
-| `bishop-squire+rewind` | 145 |
-| `bishop-squire+sacrifice` | 145 |
-| `bishop-step+magnet` | 145 |
-| `boulder+smoke` | 145 |
-| `boulder+vanguard` | 145 |
-| `convert+duchess` | 145 |
-| `convert+magnet` | 145 |
+| `aegis+freeze-ray` | 145 |
+| `aegis+rabies-dart` | 145 |
+| `aegis+vanguard` | 145 |
+| `become-king+sacrifice` | 145 |
+| `boulder+rabies-dart` | 145 |
 | `convert+rabies-dart` | 145 |
-| `convert+sacrifice` | 145 |
-| `decoy+magnet` | 145 |
-| `decoy+vanguard` | 145 |
-| `dragon+magnet` | 145 |
-| `dragon+sacrifice` | 145 |
-| `duchess+poison-dart` | 145 |
-| `magnet+page` | 145 |
-| `magnet+smoke` | 145 |
+| `page+vanguard` | 145 |
 | `poison-dart+sacrifice` | 145 |
-| `poison-dart+vanguard` | 145 |
-| `queen-pulse+rewind` | 145 |
-| `rabies-dart+rewind` | 145 |
-| `rabies-dart+smoke` | 145 |
-| `rabies-dart+vanguard` | 145 |
-| `rewind+vanguard` | 145 |
-| `sacrifice+summon-knight` | 145 |
-| `summon-knight+vanguard` | 145 |
-| `aegis+boulder` | 144 |
-| `aegis+freeze-ray` | 144 |
-| `aegis+rabies-dart` | 144 |
-| `become-king+convert` | 144 |
-| `become-king+sacrifice` | 144 |
-| `boulder+decoy` | 144 |
-| `boulder+poison-dart` | 144 |
-| `boulder+rabies-dart` | 144 |
-| `decoy+freeze-ray` | 144 |
-| `decoy+rewind` | 144 |
-| `decoy+sacrifice` | 144 |
-| `decoy+smoke` | 144 |
-| `freeze-ray+magnet` | 144 |
-| `freeze-ray+poison-dart` | 144 |
-| `freeze-ray+rewind` | 144 |
-| `magnet+poison-dart` | 144 |
-| `page+vanguard` | 144 |
-| `queen-pulse+sacrifice` | 144 |
-| `rewind+sacrifice` | 144 |
-| `summon-knight+twin` | 144 |
-| `aegis+vanguard` | 143 |
+| `queen-pulse+sacrifice` | 145 |
 | `boulder+swap` | 2 |
 | `freeze-ray+swap` | 2 |
 | `knight-hop+swap` | 2 |
