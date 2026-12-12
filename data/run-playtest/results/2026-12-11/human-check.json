@@ -1,0 +1,148 @@
+{
+ "schema": 1,
+ "experiment": "human-check",
+ "date": "2026-12-11",
+ "at": "2026-12-12T00:23:06.045Z",
+ "engine": {
+  "sha": "1f9f7f4",
+  "dirty": false,
+  "libHash": "5b3c1726fac4"
+ },
+ "budget": {
+  "trials": 16,
+  "jobs": 4,
+  "seed": "matrix per (run,level,human loadout,trial)"
+ },
+ "conclusion": "1 human ladder runs (0 won); 0 first-try clears vs bot at 16 trials; BOT-BLIND none; human REPEAT none",
+ "body": {
+  "date": "2026-12-11",
+  "since": "2026-12-04",
+  "handle": null,
+  "trials": 16,
+  "runs": [
+   {
+    "traceId": "d151dfd7",
+    "createdAt": "2026-12-06T22:17:27.705052+00:00",
+    "runId": "revenge-12",
+    "rung": 5,
+    "name": "The Moat",
+    "difficulty": "normal",
+    "outcome": "lost",
+    "endLevel": 6,
+    "posts": 1,
+    "exactReplay": true,
+    "replayedPct": 64,
+    "levels": [
+     {
+      "level": 1,
+      "deaths": 0,
+      "cleared": true,
+      "firstTry": true,
+      "arrival": "bishop-squire",
+      "signature": "bishop-squire@far>swap@diag | cap:rook/orth",
+      "replay": {
+       "level": 1,
+       "verified": 2,
+       "tylerActions": 6,
+       "clean": false,
+       "exact": true,
+       "engineWon": false
+      },
+      "botBlind": false
+     },
+     {
+      "level": 2,
+      "deaths": 0,
+      "cleared": true,
+      "firstTry": true,
+      "arrival": "bishop-squire+swap",
+      "signature": "bishop-squire@line>swap@line | cap:rook/orth",
+      "replay": {
+       "level": 2,
+       "verified": 0,
+       "tylerActions": 5,
+       "clean": false,
+       "exact": true,
+       "engineWon": false
+      },
+      "botBlind": false
+     },
+     {
+      "level": 3,
+      "deaths": 0,
+      "cleared": true,
+      "firstTry": true,
+      "arrival": "bishop-squire:2+knight-hop+swap",
+      "signature": "knight-hop | cap:knight/L",
+      "replay": {
+       "level": 3,
+       "verified": 12,
+       "tylerActions": 12,
+       "clean": true,
+       "exact": true,
+       "engineWon": true
+      },
+      "botBlind": false
+     },
+     {
+      "level": 4,
+      "deaths": 0,
+      "cleared": true,
+      "firstTry": true,
+      "arrival": "bishop-squire:2+knight-hop+swap",
+      "signature": "knight-hop | cap:rook/orth",
+      "replay": {
+       "level": 4,
+       "verified": 10,
+       "tylerActions": 10,
+       "clean": true,
+       "exact": true,
+       "engineWon": true
+      },
+      "botBlind": false
+     },
+     {
+      "level": 5,
+      "deaths": 0,
+      "cleared": true,
+      "firstTry": true,
+      "arrival": "bishop-squire:2+knight-hop+swap:2",
+      "signature": "bishop-squire@adj | cap:ally/step",
+      "replay": {
+       "level": 5,
+       "verified": 3,
+       "tylerActions": 5,
+       "clean": false,
+       "exact": true,
+       "engineWon": false
+      },
+      "botBlind": false
+     },
+     {
+      "level": 6,
+      "deaths": 1,
+      "cleared": false,
+      "firstTry": false,
+      "arrival": "bishop-squire:3+knight-hop+swap:2",
+      "signature": null,
+      "replay": {
+       "level": 6,
+       "verified": 2,
+       "tylerActions": 7,
+       "clean": false,
+       "exact": true,
+       "engineWon": false
+      },
+      "botBlind": false
+     }
+    ],
+    "repeats": []
+   }
+  ],
+  "flags": {},
+  "caveats": [
+   "3 trace rows -> 2 runs after dedupe (retry double-posts collapsed, difficulty normal).",
+   "1 run(s) are not ladder rungs — skipped."
+  ]
+ }
+}
