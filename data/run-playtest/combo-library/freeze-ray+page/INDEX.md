@@ -1,9 +1,10 @@
 # Combo-gated levels — `freeze-ray+page`
 
-7 levels where, inside at least one kit, no single card wins and this pair does.
+8 levels where, inside at least one kit, no single card wins and this pair does.
 
 | id | slot | none | this pair | kits it is gated under | other pairs in those kits | solvents that crack it | pure | date |
 |---|---|---|---|---|---|---|---|---|
+| checker-L7-v11-s357 | L7 | 0% | **70%** | [bishop-squire freeze-ray page poison-dart] | — (unique answer) | bishop-step 70%, become-king 100% | no | 2026-12-23 |
 | checker-L7-v8-s305 | L7 | 0% | **67%** | [aegis page boulder freeze-ray] | — (unique answer) | bishop-step 100%, knight-hop 90%, become-king 100% | no | 2026-11-01 |
 | checker-L8-v19-s303 | L8 | 0% | **60%** | [page queen-pulse convert freeze-ray] | — (unique answer) | none | no | 2026-10-30 |
 | checker-L8-v20-s325 | L8 | 0% | **67%** | [page queen-pulse convert freeze-ray] | — (unique answer) | become-king 23% | no | 2026-11-21 |
