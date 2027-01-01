@@ -1,6 +1,6 @@
 # Combo-gated levels — `page+rewind`
 
-12 levels where, inside at least one kit, no single card wins and this pair does.
+13 levels where, inside at least one kit, no single card wins and this pair does.
 
 | id | slot | none | this pair | kits it is gated under | other pairs in those kits | solvents that crack it | pure | date |
 |---|---|---|---|---|---|---|---|---|
@@ -14,6 +14,7 @@
 | checker-L8-v14-s250 | L8 | 0% | **77%** | [bishop-squire rewind freeze-ray page] | — (unique answer) | bishop-step 100%, knight-hop 100%, become-king 100% | no | 2026-09-07 |
 | checker-L8-v2-s279 | L8 | 0% | **63%** | [rewind twin page smoke] | queen-pulse+vanguard | none | no | 2026-10-06 |
 | checker-L9-v16-s364 | L9 | 0% | **77%** | [bishop-squire rabies-dart page rewind] | — (unique answer) | bishop-step 80%, knight-hop 60%, become-king 100% | no | 2026-12-30 |
+| checker-L9-v6-s1 | L9 | 0% | **70%** | [magnet vanguard page rewind] | rewind+twin | become-king 10% | no | 2027-01-01 |
 | checker-L9-v7-s346 | L9 | 0% | **60%** | [magnet vanguard page rewind] | convert+page | become-king 13% | no | 2026-12-12 |
 | checker-L9-v8-s303 | L9 | 0% | **60%** | [page poison-dart rewind summon-knight] | — (unique answer) | bishop-step 90%, knight-hop 100%, become-king 100% | no | 2026-10-30 |
 
